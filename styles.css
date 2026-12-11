@@ -1,3 +1,98 @@
+
+/* Vinyl Player app-store product page */
+.vinyl-page { --store-forest: #2d4935; --store-moss: #647d58; --store-paper: #f8f8f5; }
+.vinyl-page .main-nav { margin-left: auto; }
+.vinyl-page .header-actions { display: flex; }
+.store-hero { display: grid; grid-template-columns: minmax(20rem, .76fr) minmax(0, 1.24fr); gap: clamp(2.5rem, 7vw, 6.5rem); align-items: center; padding-block: 3.4rem 2rem; }
+.store-intro { max-width: 34rem; }
+.store-back { display: inline-block; margin-bottom: 2.4rem; color: var(--muted); font-size: .82rem; }
+.store-back:hover, .store-source:hover { color: var(--store-moss); }
+.store-app-row { display: flex; align-items: center; gap: 1.15rem; }
+.store-app-icon { width: 5.25rem; aspect-ratio: 1; flex: 0 0 auto; border-radius: 1.2rem; box-shadow: 0 10px 30px #1d291f20; }
+.store-kicker { color: var(--store-moss); font-size: .7rem; font-weight: 800; letter-spacing: .12em; line-height: 1.4; text-transform: uppercase; }
+.store-app-row h1 { margin-top: .2rem; font-size: clamp(2.1rem, 4vw, 3.45rem); letter-spacing: -.06em; line-height: 1.06; }
+.store-subtitle { margin-top: .3rem; color: var(--muted); font-size: .96rem; }
+.store-description { max-width: 30rem; margin-top: 1.65rem; color: #65686b; font-size: 1rem; line-height: 1.75; }
+.store-actions { display: flex; align-items: center; gap: 1.35rem; margin-top: 1.5rem; }
+.store-download { display: inline-flex; min-height: 2.8rem; align-items: center; justify-content: center; gap: .7rem; padding: .72rem 1.4rem; border: 0; border-radius: 999px; color: white; background: #527b50; font-size: .88rem; font-weight: 800; box-shadow: 0 8px 18px #355f3825; transition: transform .18s, background .18s; }
+.store-download:hover { transform: translateY(-2px); color: white; background: #3f6742; }
+.store-source { color: var(--store-moss); font-size: .86rem; font-weight: 700; }
+.store-facts { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: 1.25rem; color: #858982; font-size: .72rem; }
+.store-facts i { width: 3px; height: 3px; border-radius: 50%; background: #a2a79e; }
+.store-hero-art { margin: 0; overflow: hidden; border: 1px solid #dfe5dc; border-radius: 1.45rem; background: #19321f; box-shadow: 0 28px 75px #24312620; }
+.store-hero-art img { width: 100%; aspect-ratio: 1.5; object-fit: cover; }
+.store-scroll { grid-column: 1 / -1; display: flex; justify-content: center; align-items: center; gap: .5rem; padding-block: 1.25rem; color: #848981; font-size: .72rem; }
+.store-scroll span { color: var(--store-moss); font-size: 1rem; }
+.store-screenshots { overflow: hidden; padding-block: 5.4rem 5.8rem; background: #f0f2ed; }
+.store-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 3rem; margin-bottom: 2.5rem; }
+.store-section-heading h2, .store-how h2, .store-details h2 { margin-top: .65rem; font-size: clamp(2.1rem, 4vw, 3.4rem); letter-spacing: -.055em; line-height: 1.1; }
+.store-section-heading h2 em { color: var(--store-moss); }
+.store-section-heading > p { max-width: 25rem; margin-bottom: .3rem; color: #71766f; font-size: .9rem; line-height: 1.75; }
+.store-gallery { display: grid; grid-template-columns: 1.2fr .74fr .76fr; align-items: stretch; gap: 1.15rem; }
+.store-shot { display: flex; min-width: 0; flex-direction: column; overflow: hidden; margin: 0; border: 1px solid #e0e4de; border-radius: 1.2rem; background: #fff; box-shadow: 0 12px 30px #1c2e1c0b; }
+.store-shot-image { display: flex; min-height: 14rem; flex: 1; align-items: center; justify-content: center; overflow: hidden; padding: .7rem; background: #1c3827; }
+.store-shot-image img { width: 100%; height: 100%; max-height: 20rem; object-fit: contain; border-radius: .45rem; }
+.store-shot-compact .store-shot-image { background: linear-gradient(145deg, #1e3c29, #304e33); }
+.store-shot-compact .store-shot-image img { max-width: 16rem; }
+.store-shot figcaption { display: grid; gap: .3rem; padding: 1rem 1.1rem 1.15rem; }
+.store-shot figcaption strong { color: #29392e; font-size: .86rem; }
+.store-shot figcaption span { color: #848981; font-size: .73rem; line-height: 1.5; }
+.store-shot-note { display: flex; flex-direction: column; justify-content: center; padding: 1.5rem; border: 1px solid #dce2d8; border-radius: 1.2rem; background: #e5eadf; }
+.store-vinyl-mark { display: grid; width: 2.6rem; height: 2.6rem; place-items: center; border-radius: 50%; color: #eff3e8; background: #54704c; font-size: 1.3rem; }
+.store-shot-note p { margin-top: 1rem; color: #697267; font-size: .8rem; line-height: 1.75; }
+.store-shot-note strong { color: #324535; font-size: .9rem; }
+.store-how { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(3rem, 9vw, 9rem); align-items: start; padding-block: 5.8rem; }
+.store-how-heading > p:last-child { max-width: 20rem; margin-top: 1rem; color: var(--muted); font-size: .9rem; line-height: 1.7; }
+.store-steps { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.store-steps li { display: grid; grid-template-columns: 2.9rem 1fr; gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid #e7e5e9; }
+.store-steps li:first-child { padding-top: 0; }
+.store-steps li:last-child { border: 0; }
+.store-step-icon { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border: 1px solid #d8e0d5; border-radius: .85rem; color: var(--store-moss); background: #f2f5ef; font-size: 1.05rem; }
+.store-steps h3 { font-size: .94rem; }
+.store-steps p { margin-top: .28rem; color: #77737b; font-size: .81rem; line-height: 1.7; }
+.store-details { padding-block: 4rem; color: #f6f7f2; background: #2d4935; }
+.store-details-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.store-details .store-kicker { color: #bfd0b4; }
+.store-details h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); }
+.store-details-inner > div:first-child > p:last-child { max-width: 30rem; margin-top: .85rem; color: #d7dfd2; font-size: .87rem; line-height: 1.75; }
+.store-detail-list p { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid #ffffff23; font-size: .78rem; }
+.store-detail-list p:last-child { border: 0; }
+.store-detail-list span { color: #c2d0bc; }
+.store-detail-list strong { color: #f8f8f2; font-weight: 700; text-align: right; }
+.store-bottom { display: flex; align-items: center; gap: 1.2rem; padding-block: 3.2rem 1rem; }
+.store-bottom > img { width: 4rem; height: 4rem; flex: 0 0 auto; border-radius: 1rem; }
+.store-bottom h2 { margin-top: .25rem; font-size: clamp(1.35rem, 2.5vw, 2rem); letter-spacing: -.04em; }
+.store-bottom .store-download { margin-left: auto; }
+.store-gatekeeper { padding-block: 0 1.8rem; color: #85818a; font-size: .7rem; line-height: 1.6; }
+.store-gatekeeper strong { color: #6d6872; }
+@media (max-width: 760px) {
+  .store-hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2rem 1rem; }
+  .store-back { margin-bottom: 1.6rem; }
+  .store-hero-art { grid-row: 1; }
+  .store-scroll { padding-top: 1rem; }
+  .store-section-heading { align-items: flex-start; flex-direction: column; gap: .9rem; }
+  .store-gallery { grid-template-columns: 1fr 1fr; }
+  .store-shot-wide { grid-column: 1 / -1; }
+  .store-shot-note { min-height: 12rem; }
+  .store-how, .store-details-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .store-bottom { flex-wrap: wrap; }
+  .store-bottom .store-download { margin-left: 0; }
+}
+@media (max-width: 480px) {
+  .store-app-icon { width: 4.4rem; border-radius: 1rem; }
+  .store-actions { gap: 1rem; }
+  .store-screenshots { padding-block: 3.7rem; }
+  .store-gallery { grid-template-columns: 1fr; }
+  .store-shot-wide { grid-column: auto; }
+  .store-shot-image { min-height: 11rem; }
+  .store-shot-compact .store-shot-image { min-height: 13rem; }
+  .store-shot-note { min-height: 10rem; }
+  .store-how { padding-block: 3.8rem; }
+  .store-details { padding-block: 3.2rem; }
+  .store-detail-list p { font-size: .72rem; }
+  .store-bottom { align-items: flex-start; }
+  .store-bottom > img { width: 3.3rem; height: 3.3rem; }
+}
 @font-face { font-family: Manrope; src: url("media/fonts/manrope-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Manrope; src: url("media/fonts/manrope-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Instrument Serif"; src: url("media/fonts/instrument-serif-italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
