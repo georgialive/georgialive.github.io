@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#faf9fe">
+  <meta name="description" content="A record-player inspired macOS desktop widget for Spotify, with live album art, track details, playback progress and controls.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vinyl Player — Georgia Vrana">
+  <meta property="og:description" content="A little bit of vinyl for your desktop.">
+  <meta property="og:image" content="https://georgiavrana.com/Assets/vinyl-player/turntable.jpg">
+  <link rel="canonical" href="https://georgiavrana.com/vinyl-player.html">
+  <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="media/fonts/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/manrope-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <title>Vinyl Player — Georgia Vrana</title>
+</head>
+<body class="vinyl-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="wordmark" href="index.html#home" aria-label="Georgia Vrana, home"><span class="monogram" aria-hidden="true">gv</span>Georgia Vrana<span class="purple">.</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html#archive">Projects</a><a href="https://github.com/georgialive/vinyl-player-macos" target="_blank" rel="noopener noreferrer">Source</a></nav>
+    <div class="header-actions"><a class="text-link" href="index.html#archive">← Back to projects</a></div>
+  </div></header>
+  <main id="main">
+    <section class="vinyl-hero shell">
+      <div class="vinyl-hero-copy">
+        <p class="eyebrow">A tiny turntable for your desktop</p>
+        <h1>Your music,<br><em>in its own little world.</em></h1>
+        <p class="vinyl-lede">Vinyl Player turns the macOS desktop widget into a quiet, tactile Spotify companion: album art, the song that’s on, a live progress bar, and familiar playback controls in a record-inspired frame.</p>
+        <div class="vinyl-actions"><a class="button button-primary" href="https://github.com/georgialive/vinyl-player-macos/releases/latest/download/VinylPlayer-macOS.zip">Download for Mac <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="https://github.com/georgialive/vinyl-player-macos" target="_blank" rel="noopener noreferrer">Browse source <span aria-hidden="true">↗</span></a></div>
+        <p class="vinyl-requirements">macOS 14+ · Spotify for Mac · Free and open source</p>
+      </div>
+      <figure class="vinyl-hero-art"><img src="Assets/vinyl-player/turntable.jpg" width="1536" height="1024" alt="A close, warmly lit view of a vintage turntable with a spinning black vinyl record."><figcaption>Analog warmth. Digital convenience.</figcaption></figure>
+    </section>
+    <section class="vinyl-feature-band">
+      <div class="shell vinyl-feature-grid">
+        <article><span class="vinyl-number">01</span><h2>Always in reach</h2><p>Add the widget to your desktop. Keep the playlist open in Spotify and leave the player window out of the way.</p></article>
+        <article><span class="vinyl-number">02</span><h2>In step with Spotify</h2><p>Track, artwork, playback state, and progress follow what Spotify is playing. macOS controls the final timing of widget refreshes.</p></article>
+        <article><span class="vinyl-number">03</span><h2>Made to feel familiar</h2><p>Play or pause, skip forward or back, and choose the widget size that fits your desktop.</p></article>
+      </div>
+    </section>
+    <section class="section shell vinyl-install" aria-labelledby="install-title">
+      <div class="vinyl-install-copy"><p class="eyebrow">Up and spinning in a minute</p><h2 id="install-title">A simple setup.<br><em>No developer account.</em></h2><ol class="vinyl-steps">
+        <li><span>1</span><div><strong>Download and move to Applications</strong><p>Open the ZIP from the latest GitHub release and drag Vinyl Player to Applications.</p></div></li>
+        <li><span>2</span><div><strong>Open once and allow Spotify</strong><p>This community build is not notarized. If Gatekeeper blocks it, Control-click the app, choose Open, then confirm. Approve the Spotify control permission.</p></div></li>
+        <li><span>3</span><div><strong>Add the desktop widget</strong><p>Open Notification Center → Edit Widgets, find Vinyl Player, and add the size you like.</p></div></li>
+      </ol><p class="vinyl-smallprint">Spotify must be installed and running. Playback details stay on your Mac; the app uses Spotify’s local automation interface.</p></div>
+      <figure class="vinyl-desktop-art"><img src="Assets/vinyl-player/desktop.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="A record player on a deep green, moonlit desktop."><figcaption>A little analog calm for the desktop.</figcaption></figure>
+    </section>
+    <section class="vinyl-bottom"><div class="shell vinyl-bottom-inner"><div><p class="eyebrow">Open source · MIT license</p><h2>Make it yours.</h2><p>See the implementation, report an issue, or build the widget from source.</p></div><a class="button button-primary" href="https://github.com/georgialive/vinyl-player-macos" target="_blank" rel="noopener noreferrer">Visit Vinyl Player on GitHub <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="shell vinyl-footer"><span>© Georgia Vrana</span><a href="index.html#archive">Back to portfolio ↑</a></footer>
+</body>
+</html>
