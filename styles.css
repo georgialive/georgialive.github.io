@@ -547,3 +547,53 @@ body:has(dialog[open]) { overflow: hidden; }
 .recursion-actions { display:flex; justify-content:space-between; gap:.75rem; }
 .recursion-actions button { font-size:.875rem; min-height:2.7rem; }
 .recursion-actions button:disabled { opacity:.45; cursor:default; }
+
+/* Vinyl Player project page */
+.vinyl-page { --vinyl-forest: #263d2d; }
+.vinyl-page .main-nav { margin-left: auto; }
+.vinyl-page .header-actions { display: flex; }
+.vinyl-hero { display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(3rem, 7vw, 7rem); align-items: center; padding-block: 5.5rem 6.5rem; }
+.vinyl-hero-copy { max-width: 40rem; }
+.vinyl-hero h1 { margin-top: 1rem; font-size: clamp(3.1rem, 5.5vw, 5.4rem); }
+.vinyl-hero h1 em { color: #627c53; }
+.vinyl-lede { margin-top: 1.5rem; max-width: 37rem; color: var(--muted); font-size: 1.08rem; }
+.vinyl-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.vinyl-actions .button, .vinyl-bottom .button { display: inline-flex; gap: .9rem; align-items: center; padding: .85rem 1.2rem; border-radius: 999px; font-size: .9rem; font-weight: 700; transition: transform .18s, box-shadow .18s; }
+.vinyl-actions .button:hover, .vinyl-bottom .button:hover { transform: translateY(-2px); box-shadow: 0 9px 24px #21152f22; }
+.vinyl-actions .button-primary, .vinyl-bottom .button-primary { color: white; background: #344c37; }
+.vinyl-actions .button-secondary { border: 1px solid #c9c2cf; background: #fff; }
+.vinyl-requirements { margin-top: 1rem; color: #777180; font-size: .78rem; }
+.vinyl-hero-art, .vinyl-desktop-art { position: relative; margin: 0; overflow: hidden; border-radius: 1.5rem; background: #233428; box-shadow: 0 24px 70px #25352625; }
+.vinyl-hero-art img { width: 100%; aspect-ratio: 1.5; object-fit: cover; }
+.vinyl-hero-art figcaption, .vinyl-desktop-art figcaption { position: absolute; right: 1rem; bottom: 1rem; left: 1rem; padding: .7rem 1rem; border: 1px solid #ffffff35; border-radius: 999px; color: white; background: #17251caa; backdrop-filter: blur(12px); font-size: .76rem; }
+.vinyl-feature-band { padding-block: 3rem; color: #f8f7f1; background: #2e4431; }
+.vinyl-feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+.vinyl-feature-grid article { padding-right: 1rem; }
+.vinyl-number { display: inline-flex; width: 2rem; height: 2rem; align-items: center; justify-content: center; border: 1px solid #a6b49c77; border-radius: 50%; color: #cad4c3; font-size: .72rem; }
+.vinyl-feature-grid h2 { margin-top: 1rem; font-size: 1.28rem; letter-spacing: -.025em; }
+.vinyl-feature-grid p { margin-top: .55rem; color: #e0e7dc; font-size: .88rem; line-height: 1.75; }
+.vinyl-install { display: grid; grid-template-columns: 1fr .85fr; align-items: center; gap: clamp(3rem, 7vw, 7rem); }
+.vinyl-install h2 { margin-top: .8rem; }
+.vinyl-install h2 em { color: #627c53; }
+.vinyl-steps { display: grid; gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.vinyl-steps li { display: grid; grid-template-columns: 2.25rem 1fr; gap: .85rem; align-items: start; }
+.vinyl-steps li > span { display: grid; width: 2rem; height: 2rem; place-items: center; border: 1px solid #c4b8d4; border-radius: 50%; color: var(--purple-dark); font-size: .8rem; font-weight: 700; }
+.vinyl-steps strong { display: block; font-size: .95rem; }
+.vinyl-steps p, .vinyl-smallprint { margin-top: .25rem; color: var(--muted); font-size: .84rem; line-height: 1.7; }
+.vinyl-smallprint { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .76rem; }
+.vinyl-desktop-art { transform: rotate(1deg); }
+.vinyl-desktop-art img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.vinyl-bottom { padding-block: 3rem; background: #f2eef7; }
+.vinyl-bottom-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.vinyl-bottom h2 { margin-top: .4rem; font-size: 2rem; }
+.vinyl-bottom-inner > div > p:last-child { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
+.vinyl-footer { display: flex; justify-content: space-between; padding-block: 1.3rem; color: var(--muted); font-size: .76rem; }
+.vinyl-footer a:hover { color: var(--purple); }
+@media (max-width: 760px) {
+  .vinyl-hero, .vinyl-install { grid-template-columns: 1fr; gap: 2.2rem; }
+  .vinyl-hero { padding-block: 3.4rem 4rem; }
+  .vinyl-hero-art { grid-row: 1; }
+  .vinyl-feature-grid { grid-template-columns: 1fr; gap: 1.8rem; }
+  .vinyl-feature-grid article { padding-right: 0; }
+  .vinyl-bottom-inner { align-items: flex-start; flex-direction: column; }
+}
