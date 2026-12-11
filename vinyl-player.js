@@ -4,15 +4,11 @@ document.addEventListener("click", (event) => {
 
   let portfolioWindow = null;
   try {
-    if (
-      window.opener &&
-      !window.opener.closed &&
-      window.opener.location.origin === window.location.origin
-    ) {
+    if (window.opener && !window.opener.closed && window.opener.location.origin === window.location.origin) {
       portfolioWindow = window.opener;
     }
   } catch {
-    // A cross-origin opener cannot be used; the normal link remains the fallback.
+    // Cross-origin openers cannot be accessed; the normal link remains the fallback.
   }
 
   if (portfolioWindow) {
