@@ -1,4 +1,10 @@
 
+/* Current source-matched widget screenshots */
+.store-hero-art img { object-fit: contain; padding: 1.1rem; background: #191c17; }
+.store-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 760px) { .store-shot-large { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .store-shot-large { grid-column: auto; } }
+
 /* Vinyl Player app-store product page */
 .vinyl-page { --store-forest: #2d4935; --store-moss: #647d58; --store-paper: #f8f8f5; }
 .vinyl-page .main-nav { margin-left: auto; }
