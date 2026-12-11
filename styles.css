@@ -716,3 +716,23 @@ body:has(dialog[open]) { overflow: hidden; }
 .archive-more > summary::after { content: "+"; font-size: 1.4rem; transition: transform .2s; }
 .archive-more[open] > summary::after { transform: rotate(45deg); }
 .archive-more > summary:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; }
+
+
+/* Coffee support popup */
+.coffee-nav { border: 1px solid #d8cce8; border-radius: 999px; padding: .55rem .9rem; background: #f2edf8; color: var(--purple); font: inherit; font-weight: 700; white-space: nowrap; cursor: pointer; transition: background .18s, transform .18s; }
+.coffee-nav:hover { background: #e9def4; transform: translateY(-1px); }
+.coffee-dialog { box-sizing: border-box; width: min(36rem, calc(100% - 2rem)); padding: 2rem; color: var(--ink); text-align: center; border: 1px solid #d9cbe7; border-radius: 1.2rem; background: #fdfcff; box-shadow: 0 30px 100px #25143250; }
+.coffee-dialog::backdrop { background: #21152fb3; backdrop-filter: blur(6px); }
+.coffee-open::before { content: ""; position: fixed; inset: 0; z-index: 90; background: #21152fb3; backdrop-filter: blur(6px); }
+.coffee-dialog[open] { position: fixed; z-index: 91; inset: 0; margin: auto; }
+.coffee-dialog-head { position: relative; display: flex; justify-content: center; align-items: flex-start; gap: 1rem; }
+.coffee-dialog-head > button { position: absolute; top: -.8rem; right: -.8rem; }
+.coffee-dialog-head .eyebrow { margin: 0 0 .35rem; font-size: .7rem; letter-spacing: .12em; }
+.coffee-dialog-head h2 { font-size: 1.6rem; }
+.coffee-intro { max-width: 27rem; color: var(--muted); margin: .6rem auto 1.3rem; line-height: 1.65; }
+.coffee-dialog stripe-buy-button { display: block; width: 100%; max-width: 100%; min-height: 3rem; margin-inline: auto; }
+@media (max-width: 560px) {
+  .coffee-dialog { width: 100vw; max-width: 100vw; max-height: calc(100dvh - 1rem); padding: 1rem .75rem; border-radius: 1rem; }
+  .coffee-dialog-head > button { top: -.35rem; right: -.35rem; }
+  .coffee-intro { margin: .5rem auto 1rem; }
+}
