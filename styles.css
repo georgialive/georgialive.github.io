@@ -118,7 +118,7 @@
   --shell: 76rem;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+
 body { margin: 0; background: #fdfcff; color: var(--ink); font: 1rem/1.8 Manrope, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.17; letter-spacing: -.045em; font-weight: 700; }
