@@ -390,3 +390,13 @@ initAdvancedLab();
 initCourseMap();
 initInstrument();
 document.querySelector("#year").textContent = String(new Date().getFullYear());
+
+
+
+
+const vinylLink = document.querySelector('.archive-row[href="vinyl-player.html"]');
+vinylLink?.addEventListener("click", event => {
+   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+   const project = window.open(vinylLink.href, "_blank");
+   if (project) event.preventDefault();
+});

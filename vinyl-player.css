@@ -1,0 +1,25 @@
+/* Product-page overrides for the source-matched widget previews. */
+.vinyl-page .store-hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain !important;
+  padding: 0;
+  background: transparent;
+}
+
+.vinyl-page .store-gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.vinyl-page .store-shot-image { background: #252920; }
+.vinyl-page .store-shot-small .store-shot-image { background: linear-gradient(145deg, #20231d, #343a2f); }
+
+@media (max-width: 760px) {
+  .vinyl-page .store-shot-large { grid-column: 1 / -1; }
+}
+
+@media (max-width: 480px) {
+  .vinyl-page .store-shot-large { grid-column: auto; }
+}
