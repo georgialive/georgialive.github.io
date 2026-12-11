@@ -13,7 +13,10 @@ for (const file of ["index.html", "vinyl-player.html", "styles.css", "vinyl-play
 }
 await cp(join(root, "media"), join(output, "media"), { recursive: true });
 await mkdir(join(output, "Assets"), { recursive: true });
-await cp(join(root, "Assets/vinyl-player"), join(output, "Assets/vinyl-player"), { recursive: true });
+await mkdir(join(output, "Assets/vinyl-player"), { recursive: true });
+for (const asset of ["app-icon.png", "widget-small.svg", "widget-medium.svg", "widget-large.svg"]) {
+  await cp(join(root, "Assets/vinyl-player", asset), join(output, "Assets/vinyl-player", asset));
+}
 await cp(join(root, "Assets/project-empower.png"), join(output, "Assets/project-empower.png"));
 const sourceHtml = await readFile(join(root, "index.html"), "utf8");
 await writeFile(join(output, "index.html"), sourceHtml.replace(/<!--course-map:start-->[\s\S]*?<!--course-map:end-->/, "<!--course-map:start-->" + renderCourseMap() + "<!--course-map:end-->"));
