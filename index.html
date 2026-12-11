@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#faf9fe">
   <meta name="description" content="Georgia Vrana: Software Engineering student at Carleton, former DND cryptanalyst, and first author of published cryptography research. Explore experience, technical skills, and an interactive entropy instrument.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action https://formsubmit.co; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://js.stripe.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; frame-src https://js.stripe.com; form-action https://formsubmit.co; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Georgia Vrana — Engineering with curiosity.">
@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
   <title>Georgia Vrana — Engineering with curiosity.</title>
+  <script async src="https://js.stripe.com/v3/buy-button.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -29,7 +30,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="#home" aria-label="Georgia Vrana, back to top"><span class="monogram" aria-hidden="true">gv</span>Georgia Vrana<span class="purple">.</span></a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#experience">Work</a><a href="#about">About</a><a href="#math">Play</a><a href="#learning">Learning</a><a href="#archive">Projects</a><a class="support-nav" href="https://buy.stripe.com/bJe00iagrf9o1LceU4fYY00" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee" title="Buy me a coffee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h13v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2M2 22h18M7 4c0-1 1-1 1-2M12 4c0-1 1-1 1-2M16 4c0-1 1-1 1-2"/></svg><span>Coffee</span></a>
+        <a href="#experience">Work</a><a href="#about">About</a><a href="#math">Play</a><a href="#learning">Learning</a><a href="#archive">Projects</a><button class="support-nav coffee-nav" id="open-coffee" type="button" aria-haspopup="dialog" aria-label="Buy me a coffee" title="Buy me a coffee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h13v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2M2 22h18M7 4c0-1 1-1 1-2M12 4c0-1 1-1 1-2M16 4c0-1 1-1 1-2"/></svg><span>Coffee</span></button>
       </nav>
       <div class="header-actions"><div class="header-socials"><a class="social-icon" href="https://github.com/georgialive" target="_blank" rel="noopener noreferrer" aria-label="Explore my GitHub" title="Explore my GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2.22c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.16 1.18a10.95 10.95 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.42-2.7 5.39-5.28 5.68.41.36.78 1.06.78 2.14v3.23c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a><a class="social-icon" href="https://www.linkedin.com/in/georgiavrana/" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn" title="Connect on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="4" fill="currentColor"/><circle cx="6.5" cy="7" r="1.5" fill="white"/><path fill="white" d="M5 10h3v9H5zm5 0h2.8v1.2c.5-.8 1.3-1.5 2.8-1.5 3 0 3.4 1.9 3.4 4.4V19h-3v-4.4c0-1 0-2.3-1.5-2.3s-1.6 1.1-1.6 2.2V19H10z"/></svg></a></div>
       <a class="button button-small" href="#contact" data-contact aria-haspopup="dialog" aria-label="Let’s talk"><span class="contact-label">Let’s talk</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
@@ -222,5 +223,10 @@
   <template id="project-phishing"><div class="project-typographic"><span aria-hidden="true">@ ?</span><p>A little more awareness.<br>A stronger first defence.</p></div><div class="dialog-copy"><p>Delivered a company-wide phishing-awareness presentation explaining how attackers exploit trust, how to recognise warning signs, and practical steps people can take to protect personal and organisational information.</p><ul class="tags"><li>Cybersecurity</li><li>Security awareness</li><li>Presentation</li></ul><p class="project-date">February 2025 · Quantropi</p><div class="project-links"><a href="https://www.linkedin.com/in/georgiavrana/details/projects/" target="_blank" rel="noopener noreferrer">View presentation entry on LinkedIn</a></div></div></template>
   <template id="project-empower"><figure class="project-gallery"><img src="Assets/project-empower.png" width="1200" height="692" alt="Project Empower’s nonprofit landing page."></figure><div class="dialog-copy"><p>Worked with an international nonprofit team on Project Empower’s landing page, helping translate the organisation’s purpose into its web presence.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Team development</li></ul><p class="project-date">January–December 2023 · Project: Empower</p><div class="project-links"><a href="https://www.linkedin.com/in/georgiavrana/details/projects/" target="_blank" rel="noopener noreferrer">View project on LinkedIn</a></div></div></template>
 
+  <dialog class="coffee-dialog" id="coffee-dialog" aria-labelledby="coffee-title">
+    <div class="coffee-dialog-head"><div><p class="eyebrow">A LITTLE THANK YOU</p><h2 id="coffee-title">Buy me a coffee</h2></div><button class="dialog-close" id="close-coffee" type="button" aria-label="Close">×</button></div>
+    <p class="coffee-intro">If you’ve enjoyed something I’ve built, you can send a little coffee-sized boost. Thanks for cheering me on—it really helps keep the ideas coming!</p>
+    <stripe-buy-button buy-button-id="buy_btn_1Ula7ABbxMsCmVi0BX2Dki48" publishable-key="pk_live_51UlXQBBbxMsCmVi0s0LxqJumSkvVANDSWGnN0b6UGHHtqaWiBIvD3WDlNugq7PaMOktrwopauuJ266GxXaAS4jkt00l676bgBI"></stripe-buy-button>
+  </dialog>
 </body>
 </html>
